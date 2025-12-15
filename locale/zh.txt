@@ -1,0 +1,147 @@
+#: locale=zh
+
+## E-Learning
+
+### Answer
+questionOption_00AEEBA0_11C4_B131_41A7_90F404CDC74F.text = FIN
+questionOption_02BC60B9_1B14_5866_41AD_26809E570FCF.text = 不應該
+questionOption_03B035CE_11FD_510E_4192_011621500C85.text = 冰敷
+questionOption_01776115_11C5_F113_41A2_996222487FA8.text = 咖啡
+questionOption_03712D67_1B14_48EA_419E_B8123DB473E0.text = 應該
+questionOption_01715DAA_11FD_D136_4195_23951A1947F5.text = 熱敷
+questionOption_0108EFDF_11FD_B10F_41B0_9979E7E28A7C.text = 繼續運動
+questionOption_00497C0B_11C4_D6F7_41B0_65E8DF2D797D.text = 花生牛奶
+questionOption_00DA7547_11FD_517E_4186_1F01CE491954.text = 負負得正，再扭一次
+questionOption_00F07887_11C5_5FF9_418C_D76FA9095824.text = 黑松沙士
+
+### Question
+question_00BAC78B_11FF_B1F7_41A8_6AA2272C692B.title = 如果在運動時不小心扭到受傷，第一時間應該怎麼處理，以緩解疼痛及腫脹？
+question_0096922B_11C7_D337_4162_C75D595F358D.title = 當我們經過激烈運動後，應該喝什麼來補充電解質？
+question_03D5F174_1B14_D8ED_417C_32EBFE3A081C.title = 這邊有一台冷氣，你覺得應該打開嗎？
+
+### Question Screen
+quizQuestion_04D47817_10E7_0647_41A3_B6A9DADBE86B.ok = OK
+
+### Report Screen
+quizScore_04CA5817_10E7_0647_41A7_892577F4520B.title = - SCORE -
+quizScore_04CA5817_10E7_0647_41A7_892577F4520B.completion = Completed
+quizScore_04CA5817_10E7_0647_41A7_892577F4520B.questionsCorrect = Correct
+quizScore_04CA5817_10E7_0647_41A7_892577F4520B.downloadCSV = Download .csv
+quizScore_04CA5817_10E7_0647_41A7_892577F4520B.questionsIncorrect = Incorrect
+quizScore_04CA5817_10E7_0647_41A7_892577F4520B.items = Items Found
+quizScore_04CA5817_10E7_0647_41A7_892577F4520B.questions = Questions
+quizScore_04CA5817_10E7_0647_41A7_892577F4520B.repeat = Repeat
+quizScore_04CA5817_10E7_0647_41A7_892577F4520B.submitToLMS = Submit
+quizScore_04CA5817_10E7_0647_41A7_892577F4520B.elapsedTime = Time
+
+### Score Name
+score1.label = Score
+
+### Timeout Screen
+quizTimeout_04D46817_10E7_0647_41A6_1B014DE34861.title = - TIMEOUT -
+quizTimeout_04D46817_10E7_0647_41A6_1B014DE34861.repeat = Repeat
+quizTimeout_04D46817_10E7_0647_41A6_1B014DE34861.score = View Score
+
+## Media
+
+### Audio
+audiores_00BAED25_1D14_C86E_4164_88A1B3B93611.mp3Url = media/audio_00FCAD82_1D0C_C82A_41A3_841BB3082276_zh.mp3
+audiores_00BAED25_1D14_C86E_4164_88A1B3B93611.oggUrl = media/audio_00FCAD82_1D0C_C82A_41A3_841BB3082276_zh.ogg
+audiores_03301964_1B14_C8EE_41A3_7879C585D3C3.mp3Url = media/audio_031A32B5_1B1C_F86F_41B8_5F6A6BEED86F_zh.mp3
+audiores_03301964_1B14_C8EE_41A3_7879C585D3C3.mp3Url = media/audio_031A32B5_1B1C_F86F_41B8_5F6A6BEED86F_zh.mp3
+audiores_03301964_1B14_C8EE_41A3_7879C585D3C3.oggUrl = media/audio_031A32B5_1B1C_F86F_41B8_5F6A6BEED86F_zh.ogg
+audiores_03301964_1B14_C8EE_41A3_7879C585D3C3.oggUrl = media/audio_031A32B5_1B1C_F86F_41B8_5F6A6BEED86F_zh.ogg
+audiores_058A616A_1CF4_D8E5_41B7_E8860B5AF6AE.mp3Url = media/audio_04E462CA_1CF4_7825_41B7_3F392E4E94F1_zh.mp3
+audiores_058A616A_1CF4_D8E5_41B7_E8860B5AF6AE.oggUrl = media/audio_04E462CA_1CF4_7825_41B7_3F392E4E94F1_zh.ogg
+audiores_04E2E93C_1CFB_C85E_4190_32E5C857BA4A.mp3Url = media/audio_058835B8_1CF4_5866_41B3_AE59D245DAE5_zh.mp3
+audiores_04E2E93C_1CFB_C85E_4190_32E5C857BA4A.mp3Url = media/audio_058835B8_1CF4_5866_41B3_AE59D245DAE5_zh.mp3
+audiores_04E2E93C_1CFB_C85E_4190_32E5C857BA4A.mp3Url = media/audio_058835B8_1CF4_5866_41B3_AE59D245DAE5_zh.mp3
+audiores_04E2E93C_1CFB_C85E_4190_32E5C857BA4A.mp3Url = media/audio_058835B8_1CF4_5866_41B3_AE59D245DAE5_zh.mp3
+audiores_04E2E93C_1CFB_C85E_4190_32E5C857BA4A.mp3Url = media/audio_058835B8_1CF4_5866_41B3_AE59D245DAE5_zh.mp3
+audiores_04E2E93C_1CFB_C85E_4190_32E5C857BA4A.oggUrl = media/audio_058835B8_1CF4_5866_41B3_AE59D245DAE5_zh.ogg
+audiores_04E2E93C_1CFB_C85E_4190_32E5C857BA4A.oggUrl = media/audio_058835B8_1CF4_5866_41B3_AE59D245DAE5_zh.ogg
+audiores_04E2E93C_1CFB_C85E_4190_32E5C857BA4A.oggUrl = media/audio_058835B8_1CF4_5866_41B3_AE59D245DAE5_zh.ogg
+audiores_04E2E93C_1CFB_C85E_4190_32E5C857BA4A.oggUrl = media/audio_058835B8_1CF4_5866_41B3_AE59D245DAE5_zh.ogg
+audiores_04E2E93C_1CFB_C85E_4190_32E5C857BA4A.oggUrl = media/audio_058835B8_1CF4_5866_41B3_AE59D245DAE5_zh.ogg
+audiores_0C6D4325_1B14_D86E_41B9_C1352DF5E2BD.mp3Url = media/audio_06035223_1D0C_786A_41BA_0A273822149A_zh.mp3
+audiores_0C6D4325_1B14_D86E_41B9_C1352DF5E2BD.mp3Url = media/audio_06035223_1D0C_786A_41BA_0A273822149A_zh.mp3
+audiores_0C6D4325_1B14_D86E_41B9_C1352DF5E2BD.mp3Url = media/audio_06035223_1D0C_786A_41BA_0A273822149A_zh.mp3
+audiores_0C6D4325_1B14_D86E_41B9_C1352DF5E2BD.oggUrl = media/audio_06035223_1D0C_786A_41BA_0A273822149A_zh.ogg
+audiores_0C6D4325_1B14_D86E_41B9_C1352DF5E2BD.oggUrl = media/audio_06035223_1D0C_786A_41BA_0A273822149A_zh.ogg
+audiores_0C6D4325_1B14_D86E_41B9_C1352DF5E2BD.oggUrl = media/audio_06035223_1D0C_786A_41BA_0A273822149A_zh.ogg
+
+### Floorplan
+
+### Image
+imlevel_0B08179F_270C_49B1_41B1_950DB78E20BF.url = media/map_3D184723_1F74_D86A_41B7_5513C4600726_zh_0.png
+imlevel_0B08079F_270C_49B1_419F_FA674BBAA831.url = media/map_3D184723_1F74_D86A_41B7_5513C4600726_zh_1.png
+imlevel_0B08379F_270C_49B1_41C0_0A983B91116F.url = media/map_3D184723_1F74_D86A_41B7_5513C4600726_zh_2.png
+imlevel_0B08579F_270C_49B1_41BE_1115096E0E89.url = media/map_3D184723_1F74_D86A_41B7_5513C4600726_zh_3.png
+imlevel_0B0DF687_270C_4B91_41B6_8F911CE83435.url = media/map_3D8E85E9_1F74_7BE7_41B0_5552C394B0E3_zh_0.png
+imlevel_0B0DE687_270C_4B91_41AE_2F2F4CAB683C.url = media/map_3D8E85E9_1F74_7BE7_41B0_5552C394B0E3_zh_1.png
+imlevel_0B0D1687_270C_4B91_41BF_7836677E89DD.url = media/map_3D8E85E9_1F74_7BE7_41B0_5552C394B0E3_zh_2.png
+imlevel_0B0D2687_270C_4B91_41AE_77818D392719.url = media/map_3D8E85E9_1F74_7BE7_41B0_5552C394B0E3_zh_3.png
+imlevel_0B0B18D3_270C_47B0_41AA_AD672F359E89.url = media/map_3E51EA9A_1F75_C85A_4168_4F57A71AD4AA_zh_0.png
+imlevel_0B0B08D3_270C_47B0_41BF_823B3A4F25B8.url = media/map_3E51EA9A_1F75_C85A_4168_4F57A71AD4AA_zh_1.png
+imlevel_0B0B28D3_270C_47B0_4190_1A161C60CA38.url = media/map_3E51EA9A_1F75_C85A_4168_4F57A71AD4AA_zh_2.png
+imlevel_0B0B58D3_270C_47B0_4184_0A8191EBB47E.url = media/map_3E51EA9A_1F75_C85A_4168_4F57A71AD4AA_zh_3.png
+imlevel_0B0B78D3_270C_47B0_41BC_156A8E65A4D1.url = media/map_3E51EA9A_1F75_C85A_4168_4F57A71AD4AA_zh_4.png
+
+### Title
+panorama_03565D4A_10A1_1EC9_419E_3EC13DE73EC5.label = 2 Floors
+panorama_1E458D4A_1067_FECE_41AD_3DB9302FCCEC.label = Door In
+panorama_1D3FCA03_1067_3A3E_41A4_876A9C60CC45.label = Door Out
+panorama_1FB24091_1063_065B_41A7_98D9115A50DC.label = Machine
+panorama_020FFEB6_11CD_F311_41A7_E9B54C328705.label = Sporting
+panorama_02688168_10E3_06CA_4198_21DA40831F9F.label = Stadium Back
+panorama_02AFE669_10A1_0ACB_4154_C9D55F6DCF6C.label = Stadium Door Left
+panorama_1F3F247A_10A1_0EC9_41A9_6BE4F5B5841A.label = Stadium Door Right
+panorama_05A66490_10E3_0E5A_41A4_C1CADFBCDF34.label = Stadium Middle
+panorama_058A8C61_10E1_1EFB_4199_B341117A9F8C.label = Stage Middle
+panorama_02293368_10A1_0AC9_41A9_A7FBECAC563E.label = Stairs Down
+panorama_008591B1_10A1_065B_41AB_97C0D5BBC06E.label = Stairs Middle
+panorama_00809897_10A1_0647_41AA_E2E99BF898BC.label = Stairs Up
+panorama_026BE3D6_10A1_09D9_4183_1BA10E8ED5B9.label = Top
+panorama_03636121_10A1_067B_419A_9A8C1F0C1272.label = Up Look Down
+panorama_00A67E0C_10A1_1A4A_4196_582901CB1978.label = Water and Ice
+map_3E51EA9A_1F75_C85A_4168_4F57A71AD4AA.label = 座位區
+map_3D8E85E9_1F74_7BE7_41B0_5552C394B0E3.label = 球場
+map_3D184723_1F74_D86A_41B7_5513C4600726.label = 球場外面
+video_0C99CFDF_1B14_47DB_418D_4258E77D4A50.label = 錄製_2025_12_14_14_05_26_165
+
+### Video
+videolevel_0B77A515_270C_4EB1_418C_287D7EDD2E54.posterURL = media/video_0C99CFDF_1B14_47DB_418D_4258E77D4A50_poster_zh.jpg
+videolevel_0B77A515_270C_4EB1_418C_287D7EDD2E54.url = media/video_0C99CFDF_1B14_47DB_418D_4258E77D4A50_zh.mp4
+
+## Popup
+
+### Body
+htmlText_0C369DCB_1BF5_C83B_41A4_FB1D16733E2D.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:center;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">一雙好的鞋，可以讓運動更不容易受傷</SPAN></DIV></BODY></HTML></div>
+htmlText_03C09EC4_1BFC_482D_41AA_541D57169A05.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:center;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">羽球拍是打羽球時最重要的裝備之一，主要由拍框、拍桿和握把組成。</SPAN></DIV></BODY></HTML></div>
+htmlText_0E4DBC18_13C3_E962_417F_39CB0CA06835.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:center;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">羽球網子是比賽中用來區分雙方場地的重要設備，架設在球場中央。</SPAN></DIV></BODY></HTML></div>
+htmlText_0BB8FD75_1B34_48EE_41AA_96772022C7E0.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">單打時，無論是發球還是其他球路，都不可以越過這條線。</SPAN></DIV></BODY></HTML></div>
+htmlText_0B4FD02F_1B14_787A_41AD_FB4CECD23165.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">在打雙打時，發球不可以超過這修線</SPAN></DIV></BODY></HTML></div>
+htmlText_09D0CACE_1B0C_483A_41B5_6A35134BE9C4.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">在這個區域，你可以詳細了解羽球場，包含他的打法、規則和周邊。</SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"/></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">也可以點各種物件進行互動。</SPAN></DIV></BODY></HTML></div>
+htmlText_030DFE68_1B1C_48E5_41B5_FCFB6EC4D0DE.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">答案是不應該喔！因為羽球很輕，非常容易被「風」影響。冷氣出風口在這個位置，很容易影響打球體驗。</SPAN></DIV></BODY></HTML></div>
+htmlText_09685DA4_13C3_EAA2_41B0_01A649D9749B.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">這個是發球線，第一球發球方必須把球發過這條線，才能繼續比賽</SPAN></DIV></BODY></HTML></div>
+htmlText_0B6EF271_1B34_D8E7_416C_ABF8C39175F6.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">雙打時，所有球路都不可以越過這條線</SPAN></DIV></BODY></HTML></div>
+htmlText_0B2C7BD5_1B0B_C82F_41B1_B9985F906571.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">雙打時，除了發球以外，球不可以越過這條線。</SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"/></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">單打時，所有球路（含發球），都不可以越過這條線。</SPAN></DIV></BODY></HTML></div>
+
+### Title
+window_0BB6DD75_1B34_48EE_4192_3FECEB9DB4C5.title = 單打界線
+window_0B2E4BD5_1B0B_C82F_41B8_94DC73C9E1BD.title = 底線
+window_09D6EACE_1B0C_483A_41AC_233C35CE0189.title = 歡迎來到羽球遊戲場
+window_096E7DA4_13C3_EAA2_41B3_B83317995F58.title = 發球線
+window_030C2E68_1B1C_48E5_41B2_E70E3D352655.title = 答案
+window_0E4DFC18_13C3_E962_41B9_C8BBC3C0452C.title = 網子
+window_03C68EC4_1BFC_482D_416A_E04C27CC3955.title = 羽球拍
+window_0C307DCB_1BF5_C83B_41BA_C0B2545F9BD8.title = 羽球鞋
+window_0B68C271_1B34_D8E7_41B8_A5F43C69C822.title = 雙打界線
+window_0B4F902F_1B14_787A_4196_DD24175D71A0.title = 雙打發球底線
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Untitled 2
