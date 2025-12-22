@@ -4,36 +4,38 @@
 
 ### Answer
 questionOption_00AEEBA0_11C4_B131_41A7_90F404CDC74F.text = FIN
+questionOption_50D0DF64_45F2_7D9C_41B5_5415722F7AE6.text = 不可以
 questionOption_02BC60B9_1B14_5866_41AD_26809E570FCF.text = 不應該
 questionOption_03B035CE_11FD_510E_4192_011621500C85.text = 冰敷
-questionOption_2A15185A_3CEA_34CB_41C7_F2B643F5E623.text = 切球
 questionOption_299CD793_3CEA_3C59_41B0_7958F2BADB37.text = 切球
-questionOption_2A1656FB_3CFF_FDC9_41CA_543595DD484E.text = 反手切球
+questionOption_2A15185A_3CEA_34CB_41C7_F2B643F5E623.text = 切球
 questionOption_2A1F1A5F_3CDA_74C9_41A4_BDF8AEED48FA.text = 反手切球
-questionOption_2A15784A_3CEA_34CB_41CD_A36289D1297E.text = 反手挑遠球
+questionOption_2A1656FB_3CFF_FDC9_41CA_543595DD484E.text = 反手切球
 questionOption_2E35E7C1_3B7E_5C39_41B1_6E1AE401B754.text = 反手挑遠球
+questionOption_2A15784A_3CEA_34CB_41CD_A36289D1297E.text = 反手挑遠球
 questionOption_2906367F_3CE6_FCC8_41A5_7E9F78CCE4DE.text = 反手高遠球
+questionOption_516C9EF6_45F2_5C7D_41C7_669B3C176384.text = 可以
 questionOption_01776115_11C5_F113_41A2_996222487FA8.text = 咖啡
-questionOption_2A1F2A5F_3CDA_74C9_4190_1AFDF59D9F35.text = 回放小球
-questionOption_2A15484A_3CEA_34CB_41C8_6C9841B94943.text = 回放小球
 questionOption_2FBC0C08_3B7E_4C37_419D_C596B984DC1C.text = 回放小球
+questionOption_2A15484A_3CEA_34CB_41C8_6C9841B94943.text = 回放小球
 questionOption_2A1696FB_3CFF_FDC9_41BF_C5A74AEE2A61.text = 回放小球
+questionOption_2A1F2A5F_3CDA_74C9_4190_1AFDF59D9F35.text = 回放小球
 questionOption_299C1793_3CEA_3C59_41C1_A2D874351045.text = 回放小球
 questionOption_299C3793_3CEA_3C59_41C3_8899DFB95ADC.text = 平球
 questionOption_03712D67_1B14_48EA_419E_B8123DB473E0.text = 應該
 questionOption_299CC793_3CEA_3C59_419B_28A707CABFC4.text = 撲球
 questionOption_2A1626FB_3CFF_FDC9_41B4_143B80216D53.text = 撲球
-questionOption_2A15084A_3CEA_34CB_41B8_C038652EA568.text = 撲球
 questionOption_2A1F6A5F_3CDA_74C9_41CC_0BCCF9CB9A27.text = 撲球
+questionOption_2A15084A_3CEA_34CB_41B8_C038652EA568.text = 撲球
 questionOption_2A1F4A5F_3CDA_74C9_41C4_95BE3072778D.text = 正手切球
 questionOption_2DB75A6D_3B7F_F4C9_41CC_26B5C02EE9A8.text = 正手挑遠球
 questionOption_2A1636FB_3CFF_FDC9_41B5_E42EBC697D89.text = 正手高遠球
-questionOption_2A1F7A5F_3CDA_74C9_41C4_D5C021B1EA68.text = 正手高遠球
 questionOption_2F07ACF7_3B7E_CDD9_41B6_39A2888A93D3.text = 正手高遠球
-questionOption_2A15584A_3CEA_34CB_41A7_82E00263C925.text = 殺球
+questionOption_2A1F7A5F_3CDA_74C9_41C4_D5C021B1EA68.text = 正手高遠球
+questionOption_299C2793_3CEA_3C59_4194_3AB17087C158.text = 殺球
 questionOption_2EE17334_3B7E_D45F_41CB_1FBCDCAF9A70.text = 殺球
 questionOption_2A1666FB_3CFF_FDC9_41CC_84A88551E6D9.text = 殺球
-questionOption_299C2793_3CEA_3C59_4194_3AB17087C158.text = 殺球
+questionOption_2A15584A_3CEA_34CB_41A7_82E00263C925.text = 殺球
 questionOption_2A1F3A5F_3CDA_74C9_415B_04B546047DA2.text = 殺球
 questionOption_01715DAA_11FD_D136_4195_23951A1947F5.text = 熱敷
 questionOption_0108EFDF_11FD_B10F_41B0_9979E7E28A7C.text = 繼續運動
@@ -42,8 +44,9 @@ questionOption_00DA7547_11FD_517E_4186_1F01CE491954.text = 負負得正，再扭
 questionOption_00F07887_11C5_5FF9_418C_D76FA9095824.text = 黑松沙士
 
 ### Qualification
+calification_57900B9B_45D5_E4AB_41C3_829A67A4E73E.text = 你現在已經是頂尖運動選手了！
 calification_657E084D_40A8_0EEE_41CF_F4A9C4E4EE7E.text = 你超厲害的，再繼續加油！
-calification_64756504_40A8_065F_41C7_A1E3CCAD93BF.text = 你超棒！
+calification_64756504_40A8_065F_41C7_A1E3CCAD93BF.text = 你超棒！就快要變成專業運動員了！
 calification_295A3A1B_3D2E_D448_41C8_B60CAA03B6BF.text = 很棒喔！你已經成功踏上運動之路了
 
 ### Question
@@ -55,6 +58,7 @@ question_2A1EAA5E_3CDA_74CB_41B5_BDCCED7E3374.title = 你是右撇子，這時�
 question_00BAC78B_11FF_B1F7_41A8_6AA2272C692B.title = 如果在運動時不小心扭到受傷，第一時間應該怎麼處理，以緩解疼痛及腫脹？
 question_0096922B_11C7_D337_4162_C75D595F358D.title = 當我們經過激烈運動後，應該喝什麼來補充電解質？
 question_03D5F174_1B14_D8ED_417C_32EBFE3A081C.title = 這邊有一台冷氣，你覺得應該打開嗎？
+question_5606BD32_45CD_BDF5_41C0_6E033FA7318D.title = 運動完好熱，我想喝很多冰水！
 
 ### Question Screen
 quizQuestion_04D47817_10E7_0647_41A3_B6A9DADBE86B.ok = OK
@@ -111,19 +115,19 @@ audiores_0C6D4325_1B14_D86E_41B9_C1352DF5E2BD.oggUrl = media/audio_06035223_1D0C
 ### Floorplan
 
 ### Image
-imlevel_6129971D_41E8_026E_41C8_A4A1D12BA888.url = media/map_3D184723_1F74_D86A_41B7_5513C4600726_zh_0.png
-imlevel_6128771D_41E8_026E_41C0_EE75CA32F700.url = media/map_3D184723_1F74_D86A_41B7_5513C4600726_zh_1.png
-imlevel_6128571D_41E8_026E_41C1_80988B2E40EB.url = media/map_3D184723_1F74_D86A_41B7_5513C4600726_zh_2.png
-imlevel_6128471D_41E8_026E_41D0_8F69BAD613FC.url = media/map_3D184723_1F74_D86A_41B7_5513C4600726_zh_3.png
-imlevel_612D65D7_41E8_01F9_41B5_017FB08A7F0C.url = media/map_3D8E85E9_1F74_7BE7_41B0_5552C394B0E3_zh_0.png
-imlevel_612D35D7_41E8_01F9_41C5_28E8BBE3CB0A.url = media/map_3D8E85E9_1F74_7BE7_41B0_5552C394B0E3_zh_1.png
-imlevel_612D25D7_41E8_01F9_419D_BE1552D4C9BD.url = media/map_3D8E85E9_1F74_7BE7_41B0_5552C394B0E3_zh_2.png
-imlevel_612D15D7_41E8_01F9_41CA_6621632D901D.url = media/map_3D8E85E9_1F74_7BE7_41B0_5552C394B0E3_zh_3.png
-imlevel_61358836_41E8_0EBB_4198_4F3611AAB0D0.url = media/map_3E51EA9A_1F75_C85A_4168_4F57A71AD4AA_zh_0.png
-imlevel_61347836_41E8_0EBB_41B5_BD7E98FB5D50.url = media/map_3E51EA9A_1F75_C85A_4168_4F57A71AD4AA_zh_1.png
-imlevel_61345836_41E8_0EBB_41C3_71051202E1D1.url = media/map_3E51EA9A_1F75_C85A_4168_4F57A71AD4AA_zh_2.png
-imlevel_61343836_41E8_0EBB_41C8_8FE196993925.url = media/map_3E51EA9A_1F75_C85A_4168_4F57A71AD4AA_zh_3.png
-imlevel_61341836_41E8_0EBB_41CA_AAA8B19E18B3.url = media/map_3E51EA9A_1F75_C85A_4168_4F57A71AD4AA_zh_4.png
+imlevel_51324250_45F6_A7B4_41BA_9CF56BED9247.url = media/map_3D184723_1F74_D86A_41B7_5513C4600726_zh_0.png
+imlevel_51325250_45F6_A7B4_41D0_5BC924348D9D.url = media/map_3D184723_1F74_D86A_41B7_5513C4600726_zh_1.png
+imlevel_51326250_45F6_A7B4_41C1_EB1695BFA02B.url = media/map_3D184723_1F74_D86A_41B7_5513C4600726_zh_2.png
+imlevel_51321250_45F6_A7B4_41C4_30B5C428117A.url = media/map_3D184723_1F74_D86A_41B7_5513C4600726_zh_3.png
+imlevel_5136619D_45F6_A4AF_41CF_3F6B196CE428.url = media/map_3D8E85E9_1F74_7BE7_41B0_5552C394B0E3_zh_0.png
+imlevel_5136719D_45F6_A4AF_41C1_D22C962D95B0.url = media/map_3D8E85E9_1F74_7BE7_41B0_5552C394B0E3_zh_1.png
+imlevel_5136019D_45F6_A4AF_41A7_C9703C084B5A.url = media/map_3D8E85E9_1F74_7BE7_41B0_5552C394B0E3_zh_2.png
+imlevel_5136219D_45F6_A4AF_41C5_139E3A88D949.url = media/map_3D8E85E9_1F74_7BE7_41B0_5552C394B0E3_zh_3.png
+imlevel_512EA2E7_45F6_A49B_415E_77874E464A37.url = media/map_3E51EA9A_1F75_C85A_4168_4F57A71AD4AA_zh_0.png
+imlevel_512EB2E7_45F6_A49B_41C8_1AA7D67ED820.url = media/map_3E51EA9A_1F75_C85A_4168_4F57A71AD4AA_zh_1.png
+imlevel_512E62F0_45F6_A474_41BF_FFA5CD3ACBDC.url = media/map_3E51EA9A_1F75_C85A_4168_4F57A71AD4AA_zh_2.png
+imlevel_512E02F0_45F6_A474_41CB_38E7252F6941.url = media/map_3E51EA9A_1F75_C85A_4168_4F57A71AD4AA_zh_3.png
+imlevel_512E12F0_45F6_A474_41CF_3CFD4639AD58.url = media/map_3E51EA9A_1F75_C85A_4168_4F57A71AD4AA_zh_4.png
 
 ### Title
 panorama_03565D4A_10A1_1EC9_419E_3EC13DE73EC5.label = 2 Floors
@@ -152,12 +156,12 @@ map_3D184723_1F74_D86A_41B7_5513C4600726.label = 球場外面
 video_0C99CFDF_1B14_47DB_418D_4258E77D4A50.label = 錄製_2025_12_14_14_05_26_165
 
 ### Video
-videolevel_61D923BE_41E8_01AA_41BA_B49C407DB292.posterURL = media/video_0C99CFDF_1B14_47DB_418D_4258E77D4A50_poster_zh.jpg
-videolevel_61D923BE_41E8_01AA_41BA_B49C407DB292.url = media/video_0C99CFDF_1B14_47DB_418D_4258E77D4A50_zh.mp4
-videolevel_61252430_41E8_06B7_419F_DCFF539AF04D.posterURL = media/video_2F4208CF_3B6A_35C8_41C3_26D2A3ED4D6A_poster_zh.jpg
-videolevel_61252430_41E8_06B7_419F_DCFF539AF04D.url = media/video_2F4208CF_3B6A_35C8_41C3_26D2A3ED4D6A_zh.mp4
-videolevel_61308968_41E8_0ED7_41A3_48C062FC9A23.posterURL = media/video_6573B9E9_40B8_01A9_419A_6357EA3D2410_poster_zh.jpg
-videolevel_61308968_41E8_0ED7_41A3_48C062FC9A23.url = media/video_6573B9E9_40B8_01A9_419A_6357EA3D2410_zh.mp4
+videolevel_513DC01A_45F6_A3B4_4194_D451C3E39EB7.posterURL = media/video_0C99CFDF_1B14_47DB_418D_4258E77D4A50_poster_zh.jpg
+videolevel_513DC01A_45F6_A3B4_4194_D451C3E39EB7.url = media/video_0C99CFDF_1B14_47DB_418D_4258E77D4A50_zh.mp4
+videolevel_5138E059_45F6_A3B4_41B0_F7773CF3A05C.posterURL = media/video_2F4208CF_3B6A_35C8_41C3_26D2A3ED4D6A_poster_zh.jpg
+videolevel_5138E059_45F6_A3B4_41B0_F7773CF3A05C.url = media/video_2F4208CF_3B6A_35C8_41C3_26D2A3ED4D6A_zh.mp4
+videolevel_5125A3A7_45F6_A49B_41BB_4CF9AA92C183.posterURL = media/video_6573B9E9_40B8_01A9_419A_6357EA3D2410_poster_zh.jpg
+videolevel_5125A3A7_45F6_A49B_41BB_4CF9AA92C183.url = media/video_6573B9E9_40B8_01A9_419A_6357EA3D2410_zh.mp4
 
 ## Popup
 
@@ -165,26 +169,56 @@ videolevel_61308968_41E8_0ED7_41A3_48C062FC9A23.url = media/video_6573B9E9_40B8_
 htmlText_0C369DCB_1BF5_C83B_41A4_FB1D16733E2D.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:center;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">一雙好的鞋，可以讓運動更不容易受傷</SPAN></DIV></BODY></HTML></div>
 htmlText_03C09EC4_1BFC_482D_41AA_541D57169A05.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:center;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">羽球拍是打羽球時最重要的裝備之一，主要由拍框、拍桿和握把組成。</SPAN></DIV></BODY></HTML></div>
 htmlText_0E4DBC18_13C3_E962_417F_39CB0CA06835.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:center;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">羽球網子是比賽中用來區分雙方場地的重要設備，架設在球場中央。</SPAN></DIV></BODY></HTML></div>
+htmlText_4B3843C6_45B5_A49D_41A8_4515FAEBB1C7.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">上面有很多燈，可供光線不足時使用，但同時也可能影響打球。</SPAN></DIV></BODY></HTML></div>
 htmlText_0BB8FD75_1B34_48EE_41AA_96772022C7E0.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">單打時，無論是發球還是其他球路，都不可以越過這條線。</SPAN></DIV></BODY></HTML></div>
 htmlText_0B4FD02F_1B14_787A_41AD_FB4CECD23165.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">在打雙打時，發球不可以超過這修線</SPAN></DIV></BODY></HTML></div>
 htmlText_09D0CACE_1B0C_483A_41B5_6A35134BE9C4.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">在這個區域，你可以詳細了解羽球場，包含他的打法、規則和周邊。</SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"/></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">也可以點各種物件進行互動。</SPAN></DIV></BODY></HTML></div>
+htmlText_51C96401_45D6_E397_41C4_FC5AC579E905.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">在這裡，你可以到處點點，認識一下運動場中的各種物品。</SPAN></DIV></BODY></HTML></div>
+htmlText_55502E11_45B5_BFB7_41CE_76E1BAB528E0.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">好的球鞋可以保護腳，避免受偒</SPAN></DIV></BODY></HTML></div>
+htmlText_5358511E_45F6_65AD_41CB_F6BF68DDF093.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">如果是嚴重的受傷，第一時間是消炎，所以是冰敷。熱敷應該等過了2~3天後，促進局部循環才能做。</SPAN></DIV></BODY></HTML></div>
+htmlText_4AC02EC5_45BE_BC9F_41C6_DE13734369AA.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">如果看到有人在打球，千萬不要走進去，否則非常危險。</SPAN></DIV></BODY></HTML></div>
+htmlText_56727AC2_455F_1FC3_41C2_2FA4EE9CD0F9.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">必要時可以鋪這個以止滑</SPAN></DIV></BODY></HTML></div>
+htmlText_4A5D238E_45B2_A4AD_41C1_CE869BFFC4B1.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">打羽球時不要開，不然球會被吹走</SPAN></DIV></BODY></HTML></div>
 htmlText_285DAF05_3CDB_CC39_416C_9D1704BECDDC.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">歡迎來到訓練場，在這裡，你必須找到各種球路，並即時做出正確的判斷。如果動作太慢的話，可是會輸掉比賽的喔！</SPAN></DIV></BODY></HTML></div>
+htmlText_564AB9B7_4551_7A41_41CE_6A950CCE496C.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">當有太陽照射時，可以把這個網子拉起來，以免影響比賽。</SPAN></DIV></BODY></HTML></div>
+htmlText_574C6362_4551_2EC3_41A9_CF2A55EA913E.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">當有正式比賽時，裁判會坐在上面</SPAN></DIV></BODY></HTML></div>
+htmlText_4AA8A177_45B2_A47B_41D1_371B4EC202B1.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">穿個舒適的運動褲打球</SPAN></DIV></BODY></HTML></div>
 htmlText_030DFE68_1B1C_48E5_41B5_FCFB6EC4D0DE.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">答案是不應該喔！因為羽球很輕，非常容易被「風」影響。冷氣出風口在這個位置，很容易影響打球體驗。</SPAN></DIV></BODY></HTML></div>
+htmlText_5530EF27_45B2_7D9C_41C8_6A433F6CD8FB.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">羽球拍是打羽球的必備工具</SPAN></DIV></BODY></HTML></div>
+htmlText_4A8000FB_45BE_6474_41CB_80F55801385E.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">羽球網的高度約為155公分</SPAN></DIV></BODY></HTML></div>
 htmlText_09685DA4_13C3_EAA2_41B0_01A649D9749B.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">這個是發球線，第一球發球方必須把球發過這條線，才能繼續比賽</SPAN></DIV></BODY></HTML></div>
+htmlText_558CB526_4577_EA43_41C8_D10B48471A06.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">這裡放了打剩下的球</SPAN></DIV></BODY></HTML></div>
 htmlText_5A8F25AB_40F8_3B4A_41A5_6F50CFEE4083.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">運動完喝FIN，可以快速補充電解質，其他飲料含糖分過高，反而讓身體變得更加缺水。</SPAN></DIV></BODY></HTML></div>
+htmlText_5616C30F_45F3_E5AB_41AE_65C4B6FD5E5B.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">運動後喝冰水，可能刺激血管收縮</SPAN></DIV></BODY></HTML></div>
 htmlText_0B6EF271_1B34_D8E7_416C_ABF8C39175F6.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">雙打時，所有球路都不可以越過這條線</SPAN></DIV></BODY></HTML></div>
 htmlText_0B2C7BD5_1B0B_C82F_41B1_B9985F906571.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">雙打時，除了發球以外，球不可以越過這條線。</SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"/></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">單打時，所有球路（含發球），都不可以越過這條線。</SPAN></DIV></BODY></HTML></div>
+htmlText_542D918E_45B7_E4AD_41BC_5A252BAF9CE8.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">鞋袋可以裝球桶與球鞋</SPAN></DIV></BODY></HTML></div>
 
 ### Title
+window_535E311E_45F6_65AD_41B8_8E44B6571B8C.title = 冰敷或熱敷
+window_4A5F138E_45B2_A4AD_41C4_98F04482C606.title = 冷氣
 window_0BB6DD75_1B34_48EE_4192_3FECEB9DB4C5.title = 單打界線
+window_4B3823C6_45B5_A49D_41CB_874DD1B30D51.title = 天花板
 window_0B2E4BD5_1B0B_C82F_41B8_94DC73C9E1BD.title = 底線
+window_5648A9B7_4551_7A41_41BB_125ED55D4153.title = 摭陽網
 window_09D6EACE_1B0C_483A_41AC_233C35CE0189.title = 歡迎來到羽球遊戲場
+window_56741AC0_455F_1E3F_41A3_316CC45AD2B1.title = 止滑墊
+window_4ACE5EC5_45BE_BC9F_41B4_A46B0F12AD5D.title = 比賽場地
+window_55524E11_45B5_BFB7_4185_3D891671289E.title = 球鞋
 window_096E7DA4_13C3_EAA2_41B3_B83317995F58.title = 發球線
 window_030C2E68_1B1C_48E5_41B2_E70E3D352655.title = 答案
 window_0E4DFC18_13C3_E962_41B9_C8BBC3C0452C.title = 網子
+window_5532CF27_45B2_7D9C_41C7_5FBAD872E7FD.title = 羽球拍
 window_03C68EC4_1BFC_482D_416A_E04C27CC3955.title = 羽球拍
+window_558D6526_4577_EA43_41BD_EA61B2E1DB0A.title = 羽球桶
+window_4A81F0FB_45BE_6474_41BE_939E55E9B0E1.title = 羽球網
 window_0C307DCB_1BF5_C83B_41BA_C0B2545F9BD8.title = 羽球鞋
-window_5A8D05AB_40F8_3B4A_41CB_5AC4DB8E43B5.title = 解說
+window_574E4362_4551_2EC3_41AE_8B32922BA6B3.title = 裁判架
+window_51CF6401_45D6_E397_419E_CBE31BB5EE28.title = 認識運動場
+window_5617330F_45F3_E5AB_41BB_AB496F8177CA.title = 運動後喝冰水
+window_5A8D05AB_40F8_3B4A_41CB_5AC4DB8E43B5.title = 運動後的補水
+window_4AAAC177_45B2_A47B_41BF_45EDD612F283.title = 運動褲
+window_5433818E_45B7_E4AD_41C9_30A6F0A2E005.title = 運動鞋袋
 window_0B68C271_1B34_D8E7_41B8_A5F43C69C822.title = 雙打界線
 window_0B4F902F_1B14_787A_4196_DD24175D71A0.title = 雙打發球底線
 
